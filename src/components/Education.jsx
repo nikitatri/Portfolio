@@ -1,9 +1,9 @@
 const Education = () => {
   const education = [
     {
-      degree: "M.Tech in Information Technology",
+      degree: "M.Tech in Computer Science & Engineering",
       college: "MMMUT, Gorakhpur",
-      year: "2024 – Present",
+      year: "2025 – Present",
       score: "GPA: 8.06",
     },
     {
