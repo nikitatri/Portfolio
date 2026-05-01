@@ -1,0 +1,26 @@
+@import "tailwindcss";
+body {
+  font-family: "Montserrat", sans-serif;
+ 
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+html {
+  scroll-behavior: smooth;
+}
+button:hover {
+  transform: scale(1.05);
+}
